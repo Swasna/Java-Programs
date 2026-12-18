@@ -403,7 +403,76 @@ Age is : 19
 Name is : ravi
 Age is : 16
 --------------------------------------------------------
+						ROMAN TO INTEGER 
+import java.util.Scanner;
 
+
+public class RomanNumbers
+
+{
+
+public static void main(String[] args)
+
+{
+
+String[] romanSymbols = {"M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I"};
+
+int[] digi = {1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1};
+
+Scanner sc = new Scanner(System.in);
+
+
+System.out.println("Enter The Number Between 1 and 3999");
+
+
+int No = sc.nextInt();
+
+int CNo = No;
+
+String roman = "";
+
+
+if (No >= 1 && No <= 3999)
+
+{
+
+for (int i = 0; i < 13; i++)
+
+{
+
+while(No >= digi[i])
+
+{
+
+No = No - digi[i];
+
+roman = roman + romanSymbols[i];
+
+}
+
+}
+
+
+System.out.println("Roman Equivalent Of "+CNo+" is : "+roman);
+
+}
+
+else
+
+{
+
+System.out.println("Invalid Number");
+
+}
+
+}
+
+}
+
+OUTPUT:
+Enter The Number Between 1 and 3999
+89
+Roman Equivalent Of 89 is : LXXXIX
 
 
 
