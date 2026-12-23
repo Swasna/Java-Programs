@@ -275,6 +275,7 @@ Ans : Hello...World
 Ans : Mr.Hello...World
 ---------------------------------------------
 		DEFAULT METHOD DECLARATION
+	
 interface Test
 {
     void meth(); // method declaration
